@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Проекты, не нужные для сборки ice (arm, MediaTek, prebuilt kernel). Экономия места на runner. -->
 <manifest>
-  <remove-project path="cts" />
   <remove-project path="developers/build" />
   <remove-project path="device/google/atv" />
   <remove-project path="device/google/cuttlefish_prebuilts" />
