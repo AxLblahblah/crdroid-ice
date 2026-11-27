@@ -23,7 +23,7 @@ index 7e7c3fb..a9d8083 100644
          while (pos < len) {
              final char ch = peek(sql, pos);
  
-@@ -199,11 +206,26 @@ public class SQLiteTokenizer {
+@@ -199,10 +206,25 @@ public class SQLiteTokenizer {
                  throw genException("Semicolon is not allowed", sql);
              }
  
@@ -49,4 +49,3 @@ index 7e7c3fb..a9d8083 100644
 +        }
      }
  
-     /** 
