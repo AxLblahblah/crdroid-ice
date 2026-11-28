@@ -9,7 +9,7 @@
   <project path="kernel/xiaomi/ice" name="Jagatg/android_kernel_xiaomi_ice" remote="gh" revision="lineage-23.0" clone-depth="1" />
 
   <!-- MediaTek common -->
-  <project path="hardware/mediatek" name="Jagatg/android_hardware_mediatek" remote="gh" revision="17.0" clone-depth="1" />
+  <project path="hardware/mediatek" name="Jagatg/android_hardware_mediatek" remote="gh" <project path="hardware/mediatek" name="Jagatg/android_hardware_mediatek" remote="gh" revision="076c4c1e9e7a31019876d1ec20b7e2cb082bb889" clone-depth="1" />
   <project path="device/mediatek/sepolicy_vndr" name="LineageOS/android_device_mediatek_sepolicy_vndr" remote="gh" revision="lineage-22.2" clone-depth="1" />
 
   <!-- Clang из lineage.dependencies (нужен только для сборки ядра из исходников) -->
